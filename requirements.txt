@@ -1,0 +1,7 @@
+transformers
+torch
+pandas
+pdf2image
+Pillow
+pytesseract
+python-dotenv

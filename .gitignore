@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# Medical documents and private datasets
+data/
+datasets/
+uploads/
+patient_reports/
+
+# Generated outputs
+outputs/
+logs/
+
+# Model weights and caches
+models/
+checkpoints/
+.cache/
+huggingface/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+medical_summarization_results.csv
